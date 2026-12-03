@@ -4,7 +4,7 @@
 
 Name:           vdr-%{pname}
 Version:        1.8.4
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        A mpv player plugin for VDR
 License:        AGPL-3.0-or-later
 URL:            https://github.com/ua0lnj/vdr-plugin-mpv
@@ -46,6 +46,9 @@ DRM_CFLAGS="$(pkg-config --cflags libdrm)"
 %{vdr_libdir}/libvdr-%{pname}.so.%{vdr_apiversion}
 
 %changelog
+* Thu Dec 03 2026 Martin Gansser <martinkg@fedoraproject.org> - 1.8.4-2
+- Rebuilt for new VDR 2.8.4 API version 14
+
 * Fri Oct 16 2026 Martin Gansser <martinkg@fedoraproject.org> - 1.8.4-1
 - Rebuilt for new VDR 2.8.3 API version 14
 - Update to 1.8.4
